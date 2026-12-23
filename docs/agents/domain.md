@@ -36,12 +36,8 @@ If your output contradicts an existing ADR, surface it explicitly rather than si
 
 > _Contradicts ADR-0001 (Circuit Model is the single interchange seam) — but worth reopening because…_
 
-## Decision Log vs docs/adr/
+## The Decision Log
 
-Not two homes for the same statement. `docs/adr/` is the **authority** — the
-reasoning, the alternatives, the consequences. The `## Decision Log` table in
-`AGENTS.md` is an **index**: one row per ADR, so the decision is discoverable
-from the file agents read first. A decision with a Decision Log row but no ADR
-is incomplete; an ADR with no row is invisible.
-
-`docs/adr/README.md` carries the same index plus the template.
+The Decision Log is the table in [`docs/adr/README.md`](../adr/README.md). It is an **index**: one row per ADR, with
+the date and the reason. The ADR file is the **authority**: the reasoning, the alternatives and the consequences. A
+decision without an ADR is incomplete, and an ADR without a row is invisible.
